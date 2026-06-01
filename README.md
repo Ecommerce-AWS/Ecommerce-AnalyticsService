@@ -1,4 +1,4 @@
-﻿# Ecommerce-AnalyticsService
+# Ecommerce-AnalyticsService
 
 Event sourcing, CQRS, ClickHouse, real-time analytics
 
