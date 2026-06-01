@@ -1,4 +1,4 @@
-﻿package com.ecommerce.analyticsservice;
+package com.ecommerce.analyticsservice;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
